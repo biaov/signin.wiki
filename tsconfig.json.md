@@ -20,7 +20,6 @@
     "skipLibCheck": true,
     "types": ["vite/client", "node", "vitest/globals"],
 
-    /* 路径别名 */
     "baseUrl": "./",
     "paths": {
       "@/*": ["./examples/*"],
@@ -29,7 +28,6 @@
       "#/*": ["./dist/packages/*"]
     },
 
-    /* 模块解析策略 */
     "moduleResolution": "Bundler",
     "allowImportingTsExtensions": true,
     "resolveJsonModule": true,
@@ -37,7 +35,6 @@
     "noEmit": true,
     "jsx": "preserve",
 
-    /* 校验 */
     "strict": true
   },
   "include": ["examples/**/*.ts", "examples/**/*.vue", "mobile/**/*.ts", "mobile/**/*.vue", "tests/**/*.ts", "packages/**/*.ts", "packages/**/*.vue", "typings/shims-vue.d.ts"],
